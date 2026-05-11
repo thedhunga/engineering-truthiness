@@ -1,0 +1,22 @@
+{
+  "name": "engineering-truthiness",
+  "version": "1.0.0",
+  "description": "**A Standard for Pseudo–Ground Truth in Machine Learning Evaluation**",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:38175/git/thedhunga/engineering-truthiness"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "framer-motion": "^12.38.0"
+  }
+}
